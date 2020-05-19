@@ -15,20 +15,9 @@ This manual is for the installation, configuration and the use of the payment mo
 
 - You have installed Joomla and VirtueMart properly
 - You have Joomla administrator login details
-- Your VirtueMart website MUST be accessible on internet with below URL format:
-
-[http://www.your\_ecommerce\_domain.com/anything](http://www.your_ecommerce_domain.com/anything) or http://your\_public\_ip:port/anything
-
-The following are not supported by the plugin:
-
-http://localhost:anyport/anything or [http://127.0.0.1/anything](http://127.0.0.1/anything)
-
-_There's a server-to-server transmission between IPG gateway and the VirtueMart website__._ _When transaction completes on IPG gateway, the gateway will notify merchant's VirtueMart website asynchronously via HTTP post. If the website is not visible to IPG gateway, the HTTP post will fail. This results in the payment data in VirtueMart inconsistent._
-
-**Notes** :
 
 - We recommend before getting started you take a full backup of your website.
-- Installation &amp; screenshots are based on VirtueMart 3.2.6 and Joomla 3.8.3 version
+- Installation & screenshots are based on VirtueMart 3.2.6 and Joomla 3.8.3 version
 
 ## Installation & Configuration
 
@@ -56,10 +45,6 @@ _There's a server-to-server transmission between IPG gateway and the VirtueMart 
 - Sandbox should be set to Yes when testing and No when putting live
 ![](https://github.com/learyeoin/media/blob/master/VirtueBOIPAConfig.PNG)
 It is now installed, and you can begin testing. 
-
-![](RackMultipart20200518-4-xdaxee_html_dbcaaed29c20a82a.png)
-
-![](RackMultipart20200518-4-xdaxee_html_c8676c993c013da0.png)
 
 ## Refund
 
@@ -109,7 +94,7 @@ Yes, for a couple of reasons:
 - To test live transactions without your own SSL/TLS certificate, you could host your site with a provider that provides a secure subdomain.
 - Testing
 
-IPG will provide you with an easy test setup before going live.
+BOIPA will provide you with an easy test setup before going live.
 
 
 

@@ -81,14 +81,14 @@ To carry out a refund is simple.
 - **Debug?** Should be set to No
 ## Security
 
-1.## Do I need to use SSL/TLS on my payment pages?
+1. ## Do I need to use SSL/TLS on my payment pages?
 
 Yes, for a couple of reasons:
 
 - It's more secure. In particular, it significantly reduces your risk of being exposed to a man-in-the-middle attack.
 - Users correctly feel more comfortable sharing their payment information on pages visibly served over HTTPS. Your conversion rate is likely to be higher if your pages are served over SSL/TLS, too.
 
-2.## What if I don't want to set up SSL/TLS yet?
+2. ## What if I don't want to set up SSL/TLS yet?
 
 - You can test your page--but not live transactions--before installing your SSL/TLS certificate. You don't need to enable HTTPS until you're ready to go live.
 - To test live transactions without your own SSL/TLS certificate, you could host your site with a provider that provides a secure subdomain.
